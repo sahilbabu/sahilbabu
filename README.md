@@ -10,7 +10,7 @@ You can ask me anything about PHP, Laravel, JavaScript and Vue or even better le
 
 ## :point_right: Contact
 I'm active on Social Plateforms, so you can always reach me there, or you can send me an email: sahil_bwp@yahoo.com
-- :globe_with_meridians: Web:  [@eGooTY](https://egooty.com "eGooTY")
+- :globe_with_meridians: Web:  [@eGooTY](https://mudassarali.me "Mudassar Ali")
 - :globe_with_meridians: Twitter:  [@SahilBabu106](https://twitter.com/SahilBabu106 "Mudassar Ali")
 - :globe_with_meridians: LinkedIn:  [@SahilBabu](https://www.linkedin.com/in/sahilbabu "Mudassar Ali")
 
