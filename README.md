@@ -1,24 +1,27 @@
-![picture alt](https://egooty.com/static/img/326244-P9YZ08-291.ai.png "Title is optional")
-# :see_no_evil: Hi there 👋
-Technical Lead | Solution Architect | Fullstack Developer | Software Engineer | IT Consultant
+## Hi, I'm Mudassar Ali
 
-My name is Mudassar Ali {[@sahilbabu](https://github.com/sahilbabu "sahilbabu")}, currently living in Dubai, UAE. I'm an experienced software engineer with passion for open-source, currently working at [@eGooTY](https://egooty.com "eGooTY")
+**Senior AI Full-Stack Engineer & Technical Lead** · Dubai, UAE · Available worldwide
 
-You can ask me anything about PHP, Laravel, JavaScript and Vue or even better lets collaborate on a project based on these technologies.
+I turn ambitious ideas into software that scales: SaaS platforms, AI products and AWS systems, taken from architecture to production.
 
-> Working on open-source is my great joy in life and I want to be able to do that as much and as long as I possible can. I hope you like what I work on and that some of it is useful to you. Thanks for visiting!
+- 15+ years in software engineering, in lead roles since 2018
+- Technical Team Lead at Auxello: AWS infrastructure and Node.js microservices across backend, frontend and mobile teams
+- AI in production since 2023: agents, RAG pipelines, tool calling and document extraction, with validated outputs and human review
+- AWS Certified Solutions Architect – Associate · Toptal-vetted
 
-## :point_right: Contact
-I'm active on Social Plateforms, so you can always reach me there, or you can send me an email: sahil_bwp@yahoo.com
-- :globe_with_meridians: Web:  [@eGooTY](https://mudassarali.me "Mudassar Ali")
-- :globe_with_meridians: Twitter:  [@SahilBabu106](https://twitter.com/SahilBabu106 "Mudassar Ali")
-- :globe_with_meridians: LinkedIn:  [@SahilBabu](https://www.linkedin.com/in/sahilbabu "Mudassar Ali")
+### What I work with
 
-<!---
-sahilbabu/sahilbabu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me
---->
+**Architecture:** solution architecture, SaaS and multi-tenant platforms, event-driven microservices, API design and system integration
+**AI:** AI agents, RAG pipelines, Claude API, OpenAI API, LangChain and LangGraph
+**Backend:** Node.js, NestJS, Fastify, Python, PHP, Laravel
+**Cloud:** AWS (ECS Fargate, RDS, ElastiCache, CloudWatch), Docker, GitLab CI/CD, GitHub Actions
+**Web and mobile:** React, Next.js, TypeScript, Vue.js, Flutter
+**Data:** PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ
+
+
+### Get in touch
+
+Hiring a technical lead, or need senior help on a project?
+[Send me a message or book a 15-minute call](https://mudassarali.me/#contact)
+
+[Website](https://mudassarali.me/) · [LinkedIn](https://www.linkedin.com/in/mudassar-ali-me) · [Toptal](https://www.toptal.com/developers/resume/mudassar-ali) · [Credly](https://www.credly.com/users/mudassarali) · [Stack Overflow](https://stackoverflow.com/users/2809781/mudassar-ali) · [X](https://x.com/SahilBabu106)
