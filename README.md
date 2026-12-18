@@ -1,34 +1,97 @@
 [![Mudassar Ali, Senior Full-Stack & AI Engineer and Technical Lead](https://mudassarali.me/mudassar-ali-senior-full-stack-ai-engineer.png)](https://mudassarali.me/)
 
-## Hi, I'm Mudassar Ali
+# Mudassar Ali
+### Senior Full-Stack & AI Engineer · Technical Lead · Software Architect
 
-**Senior AI Full-Stack Engineer & Technical Lead** · Dubai, UAE · Available worldwide
+**Building intelligent products, scalable platforms and production-ready software.**
 
-I turn ambitious ideas into software that scales: SaaS platforms, AI products and AWS systems, taken from architecture to production.
+I turn ambitious ideas into reliable software systems — from solution architecture and AI integration to cloud infrastructure and production delivery.
 
-- 15+ years in software engineering, in lead roles since 2018
-- Technical Team Lead at Auxello: AWS infrastructure and Node.js microservices across backend, frontend and mobile teams
-- AI in production since 2023: agents, RAG pipelines, tool calling and document extraction, with validated outputs and human review
-- AWS Certified Solutions Architect – Associate · Toptal-vetted
+With **15+ years in software engineering** and technical leadership experience since 2018, I work across the full engineering lifecycle, helping businesses build, modernize and scale complex digital products.
 
-### What I work with
- 
-**Architecture:** solution architecture, SaaS and multi-tenant platforms, event-driven microservices, API design and system integration
-**AI:** AI agents, RAG pipelines, Claude API, OpenAI API, LangChain and LangGraph
-**Backend:** Node.js, NestJS, Fastify, Python, PHP, Laravel
-**Cloud:** AWS (ECS Fargate, RDS, ElastiCache, CloudWatch), Docker, GitLab CI/CD, GitHub Actions
-**Web and mobile:** React, Next.js, TypeScript, Vue.js, Flutter
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ
+- **Engineering Leadership:** Technical Team Lead at Auxello, leading engineering across backend, frontend and mobile teams.
+- **AI Engineering:** Building production AI solutions since 2023, including AI agents, RAG pipelines, tool calling and intelligent document processing.
+- **System Architecture:** Designing scalable SaaS platforms, distributed systems, microservices and cloud-native applications.
+- **Cloud & Infrastructure:** AWS architecture, infrastructure modernization, deployment automation and cost optimization.
+- **Professional Credentials:** AWS Certified Solutions Architect – Associate · Toptal-vetted.
 
-### Selected work
+---
 
-- [Savian: construction quality platform](https://mudassarali.me/work/construction-quality-platform), web and offline-first mobile apps with AI document features
-- [Heroku to AWS migration](https://mudassarali.me/work/heroku-to-aws), 40% lower infrastructure cost with zero downtime
-- [All case studies](https://mudassarali.me/work)
+## Engineering Expertise
 
-### Get in touch
+**Software Architecture & Engineering**
+- Solution and system architecture
+- SaaS and multi-tenant platforms
+- Distributed systems and microservices
+- Event-driven architecture
+- API design and enterprise integrations
 
-Hiring a technical lead, or need senior help on a project?
-[Send me a message or book a 15-minute call](https://mudassarali.me/#contact)
+**AI & Intelligent Systems**
+- AI agents and agentic workflows
+- Retrieval-Augmented Generation (RAG)
+- LLM integrations and tool calling
+- AI-powered document processing
+- LangChain, LangGraph, OpenAI and Claude APIs
 
-[Website](https://mudassarali.me/) · [LinkedIn](https://www.linkedin.com/in/mudassar-ali-tech) · [Toptal](https://www.toptal.com/developers/resume/mudassar-ali) · [Credly](https://www.credly.com/users/mudassarali) · [Stack Overflow](https://stackoverflow.com/users/2809781/mudassar-ali) · [X](https://x.com/SahilBabu106)
+**Backend & Platform Engineering**
+- Node.js, TypeScript, NestJS, Fastify
+- Python, PHP, Laravel
+- REST APIs and backend services
+- PostgreSQL, MySQL, MongoDB, Redis
+- RabbitMQ and asynchronous processing
+
+**Cloud & DevOps**
+- AWS: ECS Fargate, RDS, ElastiCache, CloudWatch
+- Docker and containerized applications
+- CI/CD: GitLab CI/CD and GitHub Actions
+- Cloud architecture, migrations and optimization
+
+**Frontend & Application Engineering**
+- React, Next.js, Vue.js
+- TypeScript and modern web applications
+- Flutter and mobile applications
+- Offline-first application architecture
+
+---
+
+## Selected Engineering Work
+
+### Construction Quality & Document Intelligence Platform
+Building a construction-focused platform combining web applications, offline-first mobile experiences and AI-powered document capabilities.
+
+[Explore case study →](https://mudassarali.me/work/construction-quality-platform)
+
+### Cloud Infrastructure Modernization — Heroku to AWS
+Led infrastructure migration to AWS, achieving **40% lower infrastructure costs with zero downtime**.
+
+[Explore case study →](https://mudassarali.me/work/heroku-to-aws)
+
+**More engineering work:** [mudassarali.me/work](https://mudassarali.me/work)
+
+---
+
+## Professional Credentials
+
+- AWS Certified Solutions Architect – Associate
+- Toptal-vetted engineering professional
+
+[Credly](https://www.credly.com/users/mudassarali) · [Toptal](https://www.toptal.com/developers/resume/mudassar-ali)
+
+---
+
+## Let's Connect
+
+Interested in engineering leadership, AI-powered products, complex software architecture or building scalable digital platforms?
+
+I'm open to remote opportunities, technical leadership roles and consulting engagements.
+
+- **Website:** [mudassarali.me](https://mudassarali.me/)
+- **LinkedIn:** [linkedin.com/in/mudassar-ali-tech](https://www.linkedin.com/in/mudassar-ali-tech)
+- **Email:** Contact through [my website](https://mudassarali.me/#contact)
+- **Toptal:** [Professional profile](https://www.toptal.com/developers/resume/mudassar-ali)
+- **Stack Overflow:** [Profile](https://stackoverflow.com/users/2809781/mudassar-ali)
+- **X:** [@SahilBabu106](https://x.com/SahilBabu106)
+
+---
+
+*Architecture. Engineering. Intelligence. Impact.*
